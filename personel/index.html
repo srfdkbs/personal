@@ -41,7 +41,64 @@
                 </div>
 
                 <div class="hero-visual">
-                    <!--Ağ görseli(yani resim fark etmez)-->
+
+                    <svg class="network-sphere" viewBox="0 0 500 500"
+                        xmlns="http://www.w3.org/2000/svg">
+
+                       <defs>
+                           <radialGradient id="sphereGlow">
+                            <stop offset="0%" stop-color="#25a9ff" stop-opacity="0.3"/>
+                            <stop offset="65%" stop-color="#875cff" stop-opacity="0.12"/>
+                            <stop offset="100%" stop-color="#080b18" stop-opacity="0"/>
+                           </radialGradient>
+
+                            <filter id="glow">
+                              <feGaussianBlur stdDeviation="3" result="blur"/>
+                              <feMerge>
+                                    <feMergeNode in="blur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                             </feMerge>
+                            </filter>
+                       </defs> 
+
+                       <circle cx="250" cy="250" r="220" fill="url(#sphereGlow)"/>
+
+                       <g class="network-lines">
+                           <path d="M110 160 L180 100 L260 125 L340 95 L405 160"/>
+                           <path d="M110 160 L145 245 L100 330 L175 395"/>
+                           <path d="M180 100 L205 190 L145 245 L250 250"/>
+                           <path d="M260 125 L205 190 L300 205 L405 160"/>
+                           <path d="M340 95 L300 205 L380 270 L405 160"/>
+                           <path d="M145 245 L250 250 L205 340 L175 395"/>
+                           <path d="M250 250 L300 205 L380 270 L350 370"/>
+                           <path d="M250 250 L205 340 L290 410 L350 370"/>
+                           <path d="M100 330 L205 340 L250 250"/>
+                           <path d="M380 270 L430 330 L350 370"/>
+                           <path d="M175 395 L290 410 L350 370"/>
+                           <path d="M180 100 L110 160 L100 330"/>
+                       </g>
+
+                       <g class="network-points" filter="url(#glow)">
+                            <circle cx="110" cy="160" r="5"/>
+                            <circle cx="180" cy="100" r="4"/>
+                            <circle cx="260" cy="125" r="6"/>
+                            <circle cx="340" cy="95" r="4"/>
+                            <circle cx="405" cy="160" r="5"/>
+                            <circle cx="145" cy="245" r="5"/>
+                            <circle cx="205" cy="190" r="4"/>
+                            <circle cx="300" cy="205" r="6"/>
+                            <circle cx="380" cy="270" r="5"/>
+                            <circle cx="100" cy="330" r="4"/>
+                            <circle cx="250" cy="250" r="9"/>
+                            <circle cx="205" cy="340" r="5"/>
+                            <circle cx="175" cy="395" r="4"/>
+                            <circle cx="290" cy="410" r="5"/>
+                            <circle cx="350" cy="370" r="6"/>
+                            <circle cx="430" cy="330" r="4"/>
+                       </g>
+
+                    </svg>
+
                 </div>
                 
             </div>
@@ -50,7 +107,32 @@
 
         <!-- Hakkımda -->
         <section id="hakkimda">
-            <h2>Hakkımda</h2>
+
+          <div class="about-content">
+
+              <div class="about-text">
+                  <h2>Hakkımda</h2>
+
+                  <p>
+                       Merhaba! Ben Ad Soyad.
+                       19 yaşındayım, Bilgisayar Mühendisliği 1. sınıf öğrencisiyim.
+                       Teknolojiye, yazılıma ve yeni şeyler öğrenmeye
+                       ilgi duyuyorum. Kendimi geliştirmek ve farklı
+                       alanlarda deneyim kazanmak için çalışmalar yapıyorum.
+                  </p>
+
+                  <div class="about-education">
+                       <h3>Eğitim</h3>
+                       <p>
+                          <span class="university">Selçuk Üniversitesi</span>
+                          <span class="department">Bilgisayar Mühendisliği</span>
+                       </p>
+                 </div>
+
+                </div>
+
+          </div>
+
         </section>
 
         <!-- CV -->
