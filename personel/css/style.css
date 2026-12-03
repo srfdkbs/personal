@@ -1,0 +1,70 @@
+
+/* 1. Genel ayarlar */
+:root {
+    --background: #080b18;
+    --text: #f4f4ff;
+    --muted: #a5aac0;
+    --purple: #875cff;
+    --blue: #25a9ff;
+}
+
+/* 2. Sayfanın temel ayarları */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 3. Tüm sayfa */
+body {
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(ellipse at 80% 15%, #211646 0%, transparent 35%),
+        var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* 4. Ana içerik alanı */
+main {
+    width: min(1100px, calc(100% - 40px));
+    margin: 0 auto;
+}
+
+/* 5. Sayfa bölümleri */
+section {
+    padding: 80px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* 6. Ana karşılama alanı */
+#anasayfa {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#anasayfa h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+#anasayfa p {
+    color: var(--muted);
+    font-size: 1.25rem;
+}
+
+/* 7. Diğer bölüm başlıkları */
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* 8. Sayfanın alt kısmı */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    color: var(--muted);
+}
