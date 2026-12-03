@@ -68,3 +68,229 @@ footer {
     padding: 30px 20px;
     color: var(--muted);
 }
+/* ÜST MENÜ GELİŞTİRMELERİ */
+
+/* Menü bağlantılarının geçişleri */
+.nav-links a {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Menü bağlantılarının altındaki çizgi */
+.nav-links a:not(.nav-contact)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--purple), var(--blue));
+    transition: width 0.3s ease;
+}
+
+/* Fare üzerine geldiğinde çizginin açılması */
+.nav-links a:not(.nav-contact):hover::after {
+    width: 100%;
+}
+
+/* İletişim butonuna geçiş efekti */
+.nav-links .nav-contact {
+    transition: all 0.3s ease;
+    box-shadow: 0 0 0 transparent;
+}
+
+.nav-links .nav-contact:hover {
+    box-shadow: 0 0 18px rgba(135, 92, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+
+/* ANA SAYFA TASARIMI */
+
+#anasayfa {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    padding: 100px 0;
+}
+
+/* Ana başlık */
+#anasayfa h1 {
+    max-width: 750px;
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+/* Başlık içindeki vurgu */
+#anasayfa h1 span {
+    background: linear-gradient(90deg, var(--purple), var(--blue));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Açıklama */
+#anasayfa p {
+    max-width: 600px;
+    color: var(--muted);
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+/* ANA SAYFA YERLEŞİMİ */
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-visual {
+    flex: 1;
+    min-height: 350px;
+}
+
+/* DİJİTAL GÖRSEL ALANI */
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 350px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(135, 92, 255, 0.18),
+            transparent 65%
+        );
+
+    border-radius: 50%;
+}
+
+/* DİJİTAL AĞ KÜRESİ */
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 420px;
+
+    background: radial-gradient(
+        circle,
+        rgba(135, 92, 255, 0.16),
+        transparent 70%
+    );
+}
+
+.network-sphere {
+    width: 100%;
+    max-width: 460px;
+    overflow: visible;
+    animation: sphere-float 5s ease-in-out infinite;
+}
+
+/* Bağlantı çizgileri */
+
+.network-lines {
+    fill: none;
+    stroke: #398fff;
+    stroke-width: 1.5;
+    stroke-opacity: 0.65;
+}
+
+/* Ağ noktaları */
+
+.network-points {
+    fill: #8b75ff;
+}
+
+.network-points circle:nth-child(3n) {
+    fill: #25a9ff;
+}
+
+/* Kürenin hafif hareketi */
+
+@keyframes sphere-float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+/* ================================
+   HAKKIMDA BÖLÜMÜ
+================================ */
+
+.about-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.about-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+/* Tanıtım paragrafı */
+.about-text > p {
+    color: var(--muted);
+    font-size: 1.1rem;
+    line-height: 1.9;
+    max-width: 750px;
+}
+
+/* Eğitim alanı */
+.about-education {
+    margin-top: 45px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.about-education h3 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    color: var(--text);
+}
+
+/* Üniversite ve bölüm aynı satırda */
+.about-education p {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 1rem;
+}
+
+/* Üniversite adı */
+.about-education .university {
+    color: var(--blue);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+/* Bölüm adı */
+.about-education .department {
+    color: var(--text);
+    font-size: 1rem;
+    font-weight: 400;
+}
