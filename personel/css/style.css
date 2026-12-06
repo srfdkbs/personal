@@ -294,6 +294,99 @@ footer {
     font-size: 1rem;
     font-weight: 400;
 }
+/* ================================
+   CV SAYFASI
+================================ */
+
+.cv-section {
+    min-height: 80vh;
+    padding: 90px 0;
+}
+
+.cv-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.cv-heading {
+    margin-bottom: 50px;
+}
+
+.cv-heading h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.cv-heading p {
+    color: var(--muted);
+    font-size: 1.1rem;
+}
+
+.cv-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.cv-card {
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 14px;
+    transition: 0.3s ease;
+}
+
+.cv-card:hover {
+    border-color: rgba(135, 92, 255, 0.5);
+    transform: translateY(-3px);
+}
+
+.cv-card h2 {
+    font-size: 1.4rem;
+    margin-bottom: 22px;
+}
+
+.cv-item h3 {
+    color: var(--blue);
+    font-size: 1.15rem;
+    margin-bottom: 5px;
+}
+
+.cv-item p {
+    color: var(--text);
+    margin-bottom: 5px;
+}
+
+.cv-item span {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.cv-card > p {
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+.cv-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.cv-buttons a {
+    display: inline-block;
+    padding: 11px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--text);
+    border: 1px solid var(--purple);
+    transition: 0.3s ease;
+}
+
+.cv-buttons a:hover {
+    background: var(--purple);
+    box-shadow: 0 0 18px rgba(135, 92, 255, 0.3);
+}
 
 /* ================================
    İLETİŞİM SAYFASI
